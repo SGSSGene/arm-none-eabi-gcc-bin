@@ -70,7 +70,7 @@ _build_gcc() {
     --enable-gnu-indirect-function \
     --with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' \
     --with-pkgversion='Arch Repository' \
-    --with-bugurl='https://bugs.archlinux.org/' \
+    --with-bugurl='https://gitlab.archlinux.org/archlinux/packaging/packages/arm-none-eabi-gcc/-/issues' \
     --with-multilib-list=rmprofile
 
   make INHIBIT_LIBC_CFLAGS='-DUSE_TM_CLONE_REGISTRY=0'
